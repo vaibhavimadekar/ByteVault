@@ -23,14 +23,17 @@ public class CacheController {
      * SET
      */
     @PostMapping
-    public ResponseEntity<Void> set(@Valid @RequestBody CacheRequest request) {
+    public ResponseEntity<Void> set(
+            @Valid @RequestBody CacheRequest request) {
 
         cacheService.set(
                 request.getKey(),
-                request.getValue()
+                request.getValue(),
+                request.getTtlSeconds()
         );
 
         return ResponseEntity.status(HttpStatus.CREATED).build();
+
     }
 
     /**

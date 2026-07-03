@@ -6,6 +6,8 @@ public interface CacheService {
 
     void set(String key, Object value);
 
+    void set(String key, Object value, long ttlSeconds);
+
     CacheEntry<?> get(String key);
 
     void delete(String key);

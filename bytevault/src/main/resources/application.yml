@@ -9,3 +9,7 @@ logging:
   level:
     root: INFO
     com.bytevault: DEBUG
+
+bytevault:
+  cache:
+    capacity: 100

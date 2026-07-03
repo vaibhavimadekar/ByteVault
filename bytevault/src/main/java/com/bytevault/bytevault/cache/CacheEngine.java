@@ -1,11 +1,12 @@
 package com.bytevault.bytevault.cache;
 
-
 import com.bytevault.bytevault.model.CacheEntry;
 
 public interface CacheEngine {
 
     void set(String key, Object value);
+
+    void set(String key, Object value, long ttlSeconds);
 
     CacheEntry<?> get(String key);
 
@@ -16,5 +17,7 @@ public interface CacheEngine {
     void clear();
 
     int size();
+
+    void cleanupExpiredEntries();
 
 }

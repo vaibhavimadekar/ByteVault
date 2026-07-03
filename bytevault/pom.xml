@@ -6,10 +6,11 @@
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
 		<version>4.1.0</version>
+
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.bytevault</groupId>
-	<artifactId>butevault</artifactId>
+	<artifactId>bytevault</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
