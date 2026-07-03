@@ -1,4 +1,4 @@
-package com.bytevault.butevault;
+package com.bytevault.bytevault;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

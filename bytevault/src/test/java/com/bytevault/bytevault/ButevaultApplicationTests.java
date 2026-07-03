@@ -1,4 +1,4 @@
-package com.bytevault.butevault;
+package com.bytevault.bytevault;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
